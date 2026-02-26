@@ -1,0 +1,32 @@
+.book-info {
+    display:flex;
+    align-items: center;
+    margin: 10px;
+    border: 3px solid black;
+}
+
+.book-info > *{
+    padding: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+.book-form:not([class*="visible"]) {
+    display:none;
+}
+
+.visible {
+    background-color: white;
+    border: 3px solid gray;
+    width: 900px;
+    height: 100px;
+    display: flex;
+    justify-self: center;
+}
+
+input, label, .submit {
+    margin: auto;
+}
